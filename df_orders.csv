@@ -1,0 +1,11 @@
+Order_ID,Customer_Segment,Order_Value,Discount_Applied,Shipping_Days
+1001,Retail,450,False,4
+1002,Corporate,720,True,3
+1003,Retail,300,False,6
+1004,SMB,650,True,2
+1005,Corporate,850,True,5
+1006,Retail,520,True,3
+1007,SMB,480,False,7
+1008,Corporate,1100,True,2
+1009,Retail,750,True,4
+1010,Corporate,620,False,5
